@@ -1,0 +1,166 @@
+@font-face {
+  font-family: Afacad;
+  src: url(./media/fonts/Afacad-Regular.ttf);
+}
+@font-face {
+  font-family: Afacad-SemiBold;
+  src: url(./media/fonts/Afacad-SemiBold.ttf);
+}
+
+
+
+/* GENERAL */
+.font-test {
+  font: var(--text-6xl);
+}
+.color-test {
+  color: var(--primary-500);
+  background-color: var(--surface-100);
+}
+.shadow-test {
+  box-shadow: var(--center-200-shadow);
+}
+.border-test {
+  border: var(--border-dashed-md);
+}
+.radius-test {
+  border-radius: var(--radius-md);
+}
+
+
+
+/* LAYOUT */
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  justify-content: center;
+  align-items: center;
+  margin: 48px;
+  padding: 100px;
+}
+.button {
+  text-align: center;
+  padding: 24px;
+  cursor: pointer;
+  font: var(--text-2xl);
+  color: var(--surface-50);
+  border-radius: var(--radius-sm);
+  background-color: var(--primary-400);
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+
+/* RESPONSIVE */
+@media screen and (max-width: 800px) {
+  .font-test {
+    font: var(--text-2xl);
+  }
+  .main-layout {
+    margin: 40px 20px;
+    padding: 24px;
+  }
+  .button {
+    padding: 14px;
+    font: var(--text-xl);
+  }
+  a {
+    width: 100%;
+  }
+}
+
+
+
+:root {
+  /* TEXT STYLES */
+  /* [font-style] [font-weight] [font-size]/[line-height] [font-family] */
+  --text-6xl: normal 60px/1.5 Afacad;
+  --text-6xl-bold: normal 60px/1.5 Afacad-SemiBold;
+
+  --text-5xl: normal 44px/1.5 Afacad;
+  --text-5xl-bold: normal bold 44px/1.5 Afacad-SemiBold;
+
+  --text-4xl: normal 32px/1.5 Afacad;
+  --text-4xl-bold: normal 32px/1.5 Afacad-SemiBold;
+
+  --text-3xl: normal 28px/1.5 Afacad;
+  --text-3xl-bold: normal 28px/1.5 Afacad-SemiBold;
+
+  --text-2xl: normal 24px/1.5 Afacad;
+  --text-2xl-bold: normal 24px/1.5 Afacad-SemiBold;
+
+  --text-xl: normal 20px/1.5 Afacad;
+  --text-xl-bold: normal 20px/1.5 Afacad-SemiBold;
+
+  --text-lg: normal 18px/1.5 Afacad;
+  --text-lg-bold: normal 18px/1.5 Afacad-SemiBold;
+
+  --text-base: normal 1rem/1.5 Afacad;
+  --text-base-bold: normal 16px/1.5 Afacad-SemiBold;
+
+  --text-sm: normal 14px/1.5 Afacad;
+  --text-sm-bold: normal 14px/1.5 Afacad-SemiBold;
+
+  --text-xs: normal 12px/1.5 Afacad;
+  --text-xs-bold: normal 12px/1.5 Afacad-SemiBold;
+
+  /* COLOR STYLES */
+  --primary-100: #f4f9fa;
+  --primary-200: #e7f6fa;
+  --primary-300: #b0dce8;
+  --primary-400: #39a7c6;
+  --primary-500: #226477;
+
+  --secondary-100: #f9f4eb;
+  --secondary-200: #f1e5d0;
+  --secondary-300: #cc9f50;
+  --secondary-400: #9e752e;
+  --secondary-500: #775822;
+
+  --surface-50: #ffffff;
+  --surface-100: #f5f5f5;
+  --surface-200: #e6e6e6;
+  --surface-300: #999999;
+  --surface-400: #666666;
+  --surface-500: #333333;
+
+  --info-200: #f0f0fa;
+  --info-300: #6666cc;
+  --info-400: #262673;
+
+  --success-200: #f0faf1;
+  --success-300: #40bf55;
+  --success-400: #267333;
+
+  --warning-200: #faefd1;
+  --warning-300: #e6af19;
+  --warning-400: #5c460a;
+
+  --danger-200: #fae9e5;
+  --danger-300: #e06952;
+  --danger-400: #822917;
+
+  /* EFFECT STYLES */
+  /* Shadows */
+  /* [horizontal offset] [vertical offset] [blur] [spread] [color] [inset,initial,inherit]*/
+  --center-100-shadow: 0px 6px -6px 14px #33333312, 0px 10px -4px 32px #33333310;
+  --center-200-shadow: 0px 6px 14px 4px #33333350;
+  --up-100-shadow: 0px -2px -2px 4px #33333312, 0px -4px -2px 4px #33333308;
+  --up-200-shadow: 0px -4px -4px 6px #33333312, 0px -8px -4px 8px #33333308;
+  --down-100-shadow: 0px 2px -2px 4px #33333312, 0px 4px -2px 4px #33333308;
+  --down-200-shadow: 0px 4px -4px 6px #33333312, 0px 8px -4px 8px #33333308;
+
+  /* Border */
+  /* [width] [style] [color] */
+  --border-dashed-sm: 4px dashed var(--primary-400);
+  --border-dashed-md: 6px dashed var(--primary-400);
+
+  /* Radius */
+  --radius-sm: 14px;
+  --radius-md: 24px;
+  --radius-lg: 48px;
+}
